@@ -1,0 +1,10 @@
+m = input("Enter your score for Mathematics: ")
+b = input("Enter your score for Biology: ")
+h = input("Enter your score for History: ")
+e = input("Enter your score for English: ")
+f = input("Enter your score for French: ")
+scores = {"Mathematics": m,"Biology": b, "History": h, "English": e, "French": f}
+total = (int(m)+int(b)+int(h)+int(e)+int(f))
+average = total / len(scores)
+print("Total marks:", total)
+print("Average marks:", average)
